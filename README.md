@@ -5,7 +5,8 @@
 <a href="https://flkochu.github.io/"><img src="https://img.shields.io/badge/portafolio-flkochu.github.io-2DE2F0?style=flat-square&labelColor=100B20" alt="Portafolio"></a>
 <a href="https://www.linkedin.com/in/adan-lopez-lozano-586b75325/"><img src="https://img.shields.io/badge/LinkedIn-Ad%C3%A1n%20L%C3%B3pez%20Lozano-A47BFF?style=flat-square&labelColor=100B20" alt="LinkedIn"></a>
 <img src="https://img.shields.io/badge/Huawei%20ICT%20Competition-First%20Prize-FF3B8D?style=flat-square&labelColor=100B20" alt="First Prize, Huawei ICT Competition 2025–2026">
-<img src="https://img.shields.io/badge/paper-aceptado%20en%20COMRob-F5E642?style=flat-square&labelColor=100B20" alt="Paper aceptado en COMRob">
+<img src="https://img.shields.io/badge/competencia%20de%20Intel-ganada-FF8C42?style=flat-square&labelColor=100B20" alt="Competencia de Intel, ganada con Plague Bot">
+<img src="https://img.shields.io/badge/paper-presentado%20en%20COMRob-F5E642?style=flat-square&labelColor=100B20" alt="Paper presentado en COMRob">
 <img src="https://komarev.com/ghpvc/?username=flkochu&style=flat-square&color=3CF5B1&label=visitas" alt="Visitas al perfil">
 
 <br><br>
